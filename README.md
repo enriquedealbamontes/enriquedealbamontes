@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Enrique 👋
 
-<!--
-**enriquedealbamontes/enriquedealbamontes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Science & AI student with a background in operations, leadership and business management.
 
-Here are some ideas to get you started:
+Currently building projects focused on:
+- Data analysis
+- Python
+- Machine Learning fundamentals
+- Business analytics
+- Data visualization
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tools & Technologies
+
+- Python
+- Pandas
+- Jupyter Notebook
+- Matplotlib
+- Seaborn
+- Git & GitHub
+
+## Current Goals
+
+- Build a strong data portfolio
+- Develop real-world analytics projects
+- Transition into Data & AI roles
+- Keep learning and improving every day
+
+## Featured Projects
+
+Coming soon 🚀
